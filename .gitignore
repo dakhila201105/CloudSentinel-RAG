@@ -11,3 +11,6 @@ venv/
 _friend_project_snapshot/
 CloudSentinel-BookStream-Integrated/
 output/
+
+# Local OWASP-only RAG vector database
+instance/owasp_chroma/
